@@ -4,7 +4,7 @@ A one-page storefront for **AZZAR**, a bags and accessories shop in Mansoura, Eg
 
 **Live site:** https://mahmoud-mansour5.github.io/azzar-website/
 
-![AZZAR](preview.png)
+![AZZAR](preview-azzar.png)
 
 ## What it does
 
